@@ -1,0 +1,38 @@
+{
+  "brand": "Shikkhapath",
+  "nav": {
+    "home": "Home",
+    "courses": "Courses",
+    "blog": "Blog",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Log in",
+    "signup": "Sign up",
+    "dashboard": "Dashboard"
+  },
+  "footer": {
+    "tagline": "Premium online learning, Bengali first.",
+    "quickLinks": "Quick links",
+    "legal": "Legal",
+    "newsletter": "Newsletter",
+    "newsletterDesc": "Subscribe for new courses and updates.",
+    "emailPlaceholder": "Your email",
+    "subscribe": "Subscribe",
+    "terms": "Terms",
+    "privacy": "Privacy",
+    "refund": "Refund policy",
+    "rights": "All rights reserved."
+  },
+  "common": {
+    "comingSoon": "Coming soon",
+    "phase": "Phase"
+  },
+  "home": {
+    "heroBadge": "A new home for Bengali-first learning",
+    "heroTitle": "A refined platform for acquiring knowledge",
+    "heroSub": "Learn from the best instructors. At your own pace, anytime, anywhere.",
+    "ctaPrimary": "Browse courses",
+    "ctaSecondary": "Start for free",
+    "placeholder": "This page will be completed in Phase 3. Currently demonstrating the design system."
+  }
+}
